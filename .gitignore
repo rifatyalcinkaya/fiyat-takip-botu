@@ -1,0 +1,14 @@
+# Gizli bilgiler: ASLA GitHub'a gönderilmemeli
+.env
+
+# Bilgisayarda oluşan veritabanı dosyası
+*.db
+
+# Python'un kendi oluşturduğu geçici dosyalar
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Kişisel bilgisayara özel başlatma dosyaları
+*.bat
